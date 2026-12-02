@@ -40,7 +40,7 @@ SUPABASE_SERVICE_ROLE_KEY=your_service_role_key
 
 # Claude AI
 ANTHROPIC_API_KEY=your_anthropic_key
-ANTHROPIC_MODEL=claude-sonnet-4-5-20250929
+ANTHROPIC_MODEL=claude-sonnet-5-5
 
 # ElevenLabs (Two-Host Setup)
 ELEVENLABS_API_KEY=your_elevenlabs_key

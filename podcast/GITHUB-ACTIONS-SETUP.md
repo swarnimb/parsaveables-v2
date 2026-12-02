@@ -27,7 +27,7 @@ You need to add these secrets to your GitHub repository:
 | `VITE_SUPABASE_URL` | `https://bcovevbtcdsgzbrieiin.supabase.co` |
 | `SUPABASE_SERVICE_ROLE_KEY` | `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3M...` (your service role key) |
 | `ANTHROPIC_API_KEY` | `sk-ant-api03-rzzFLJk4tA8eD3N21C9DpFTx...` (your Anthropic key) |
-| `ANTHROPIC_MODEL` | `claude-sonnet-4-5-20250929` |
+| `ANTHROPIC_MODEL` | `claude-sonnet-5-5` |
 | `ELEVENLABS_API_KEY` | `sk_bea21bf387197581aebdb415642e0e5ffb61c8c2fe9ec152` |
 | `ELEVENLABS_HOST_VOICE_ID` | `hA4zGnmTwX2NQiTRMt7o` (Annie's voice) |
 | `ELEVENLABS_COHOST_VOICE_ID` | `50y2RdLRjpTShM4ZFm5D` (Hyzer's voice) |
