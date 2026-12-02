@@ -45,7 +45,7 @@ const config = {
   },
   anthropic: {
     apiKey: process.env.ANTHROPIC_API_KEY,
-    model: process.env.ANTHROPIC_MODEL || 'claude-sonnet-4-5-20250929'
+    model: process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5'
   },
   elevenlabs: {
     apiKey: process.env.ELEVENLABS_API_KEY,
