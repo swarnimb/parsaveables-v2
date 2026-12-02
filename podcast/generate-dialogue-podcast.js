@@ -594,7 +594,6 @@ NOW WRITE THE FULL DIALOGUE:`;
   const message = await anthropic.messages.create({
     model: config.anthropic.model,
     max_tokens: 3000,
-    temperature: 0.9, // Higher temp for more creative, natural dialogue
     messages: [{
       role: 'user',
       content: prompt
@@ -921,6 +920,15 @@ async function main() {
       blessings: data.blessings.length,
       transactions: data.transactions.length
     });
+
+    // No rounds played → nothing to recap; skip before spending Claude/ElevenLabs credits
+    if (data.rounds.length === 0) {
+      log('SKIP', '⏭️  No rounds in period — skipping episode', {
+        periodStart: episodeInfo.periodStart,
+        periodEnd: episodeInfo.periodEnd
+      });
+      process.exit(0);
+    }
 
     // Step 5: Generate dialogue script
     await logToDatabase(null, 'generate_script');
